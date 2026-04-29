@@ -1,0 +1,15 @@
+[Unit]
+Description=JARVIS AI
+After=network.target sound.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/jarvis
+Environment=JARVIS_MODE=compact
+ExecStart=/home/pi/jarvis/venv/bin/python jarvis.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
