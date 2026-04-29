@@ -37,5 +37,6 @@ multimodal_memory/documents/
 prm_logs/
 evaluation_logs/
 testing_*_report.json
+OmniParser/
 
 known_faces/faces.json
