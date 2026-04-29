@@ -545,25 +545,6 @@ python -m pytest test_phase18_features.py
 find . -maxdepth 2 -type f | head
 ```
 
-## Suggested Validation
-
-If you change runtime behavior, these are the most relevant smoke checks:
-
-- Start `python jarvis.py` and confirm startup logs show the core systems coming online.
-- Check memory commands such as `memory stats`, `what do you know about me`, and `behavioral dashboard`.
-- Verify file, screen, and camera commands on the target platform.
-- Confirm MCP servers start when their tokens are configured.
-- Verify `push to github` and GitHub issue creation if `GITHUB_TOKEN` is present.
-
-## Where To Extend The System
-
-- Add new voice or UI commands in `jarvis.py`.
-- Add new memory behavior under `core/memory/`.
-- Add new routing logic in `core/orchestration/`.
-- Add new specialized agents in `core/agents/`.
-- Add new external tools through `core/mcp/` and `config/mcp_servers.json`.
-- Add new platform integrations under `core/platforms/`.
-
 ## Summary
 
 JARVIS is currently organized as a consolidated assistant platform with a broad command surface, layered memory, agent orchestration, MCP integration, and a strong bias toward local execution with selective cloud fallback.
