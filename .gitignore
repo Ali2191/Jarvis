@@ -1,6 +1,7 @@
 .DS_Store
 .env
 .env.*
+!.env.example
 __pycache__/
 *.py[cod]
 *.log
@@ -40,3 +41,6 @@ testing_*_report.json
 OmniParser/
 
 known_faces/faces.json
+
+# State written while JARVIS runs
+core/memory/storage/
